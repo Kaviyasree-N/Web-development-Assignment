@@ -1,0 +1,351 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #0077b6;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--primary); /* or your preferred header color */
+}
+
+.header-gif img {
+  width: 120px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav li:hover,
+nav li:focus-within {
+  background-color: #007BFF; /* Blue background on hover */
+}
+nav li:hover a,
+nav li:focus-within a {
+  color: white; /* Keep text white for contrast */
+}
+
+.hero {
+  background: url('blue.jpg') center/cover no-repeat;
+  color: black;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero button {
+  padding: 0.8rem 1.5rem;
+  background-color:#0077b6;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.hero-gif img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.hero-gif {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.trust-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background: #f0f8ff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.stat-card {
+  background: white;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  color: #007BFF;
+}
+.stat-card p {
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+.video-banner video {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Styling for Embedded Videos */
+.video-grid iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.video-grid iframe:hover {
+  transform: scale(1.03);
+}
+
+.gallery, .achievements, .packages, .contact {
+  padding: 2rem;
+  background-color: white;
+  margin: 1rem;
+  border-radius: 8px;
+}
+.achievements {
+  background: linear-gradient(135deg, #ffe8d6, #fff);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.achievement-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.achievement-card span {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.achievement-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+.testimonials {
+  background: linear-gradient(135deg, #fff5e6, #ffe8d6);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-style: italic;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: scale(1.03);
+}
+
+.testimonial-card h4 {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+.booking {
+  padding: 2rem;
+  background-color: lightskyblue;
+  margin: 1rem;
+  border-radius: 8px;
+}
+
+.booking form {
+  display: grid;
+  gap: 1rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+.booking label {
+  font-weight: bold;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.booking button {
+  padding: 0.8rem;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+.booking button:hover {
+  background-color: #005f8d;
+}
+img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.search-packages {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  background: #e6f7ff;
+}
+
+.search-packages input {
+  padding: 0.75rem;
+  width: 300px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-packages button {
+  padding: 0.75rem 1.5rem;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+  cursor: pointer;
+
+}
+.logo:hover {
+  transform: scale(1.2);
+}
+
+.destination {
+  text-align: center;
+}
+
+.destination p {
+  margin-top: 0.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #333;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+button {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
